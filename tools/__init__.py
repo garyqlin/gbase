@@ -20,6 +20,7 @@ from . import (  # noqa: F401
     docx_gen,  # noqa: F401
     feishu_send,  # noqa: F401
     file_checker,  # noqa: F401
+    floo_sandbox,  # noqa: F401
     forge_verify,  # noqa: F401
     gen_pro_report,  # noqa: F401 (Playwright 版，更高 PQ)
     hive_mind,  # noqa: F401
@@ -206,6 +207,14 @@ def _register_new_skills():
         ["运行", "执行", "测试", "编译", "跑一下", "运行一下", "run", "execute"],
         [
             "exec_command",
+        ],
+    )
+
+    register_toolset(
+        "floo_sandbox",
+        ["沙箱", "隔离执行", "sandbox", "floo", "远程执行", "run code"],
+        [
+            "floo_sandbox_exec",
         ],
     )
 
@@ -464,6 +473,7 @@ def _register_new_skills():
             "self",
             "read",
             "exec",
+            "floo_sandbox",
             "mail",
             "brain",
             "path",
@@ -509,6 +519,7 @@ def _register_new_skills():
             "learn",
             "read",
             "exec",
+            "floo_sandbox",
             "mail",
             "brain",
             "path",

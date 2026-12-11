@@ -30,6 +30,7 @@ gbase = "gbase.cli:main"
 
 [project.optional-dependencies]
 server = ["uvicorn>=0.34.0"]
+sandbox = ["floo-sandbox>=0.2"]
 
 
 [build-system]
